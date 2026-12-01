@@ -35,7 +35,7 @@
     <section>
       <h2>Contato</h2>
       <p>Email: carloshasf.92@gmail.com</p>
-      <p>GitHub: https://github.com/carloshasf92-stack<p>
+      <p>GitHub: https://github.com/carloshasf92-stack</p>
     </section>
   </main>
 </body>
